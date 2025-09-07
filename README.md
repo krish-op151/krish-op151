@@ -5,10 +5,9 @@
 ---
 
 ## 🧑‍💻 About Me  
-- 🎓 Graduated Computer Science & Engineering student (7.66 CGPA)  
+- 🎓 Graduated Computer Science & Engineering student  
 - 💻 Skilled in **Java, Python, C++, JavaScript, SQL**  
-- ⚡ Focused on **Frontend, AI Applications & Human-Computer Interaction**  
-- 🏆 Awarded **Pride of CSE Award** among 1000+ students  
+- ⚡ Focused on **Frontend, AI Applications & Human-Computer Interaction**   
 - 🎯 Currently exploring **Full-Stack AI-driven applications**  
 
 ---
@@ -57,11 +56,6 @@
 
 ---
 
-## 📜 Certifications  
-- 🎓 Front-End Web Development with React – *Coursera*  
-- 🤖 Developing AI Applications with Python & Flask – *IBM*  
-
----
 
 ## 📬 Connect With Me  
 
