@@ -5,7 +5,7 @@
 ---
 
 ## 🧑‍💻 About Me  
-- 🎓 Final-year Computer Science & Engineering student (7.66 CGPA)  
+- 🎓 Graduated Computer Science & Engineering student (7.66 CGPA)  
 - 💻 Skilled in **Java, Python, C++, JavaScript, SQL**  
 - ⚡ Focused on **Frontend, AI Applications & Human-Computer Interaction**  
 - 🏆 Awarded **Pride of CSE Award** among 1000+ students  
